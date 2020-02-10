@@ -23,14 +23,14 @@ $('#slider').nivoSlider({
     prevText: 'Prev',
     nextText: 'Next',
     randomStart: false,
-    beforeChange: function(){},     // function(slideIndex, runtimeVars, options)
-    afterChange: function(){},      // function(slideIndex, runtimeVars, options)
-    slideshowEnd: function(){},     // function(slideIndex, runtimeVars, options)
-    lastSlide: function(){},        // function(slideIndex, runtimeVars, options)
-    afterInit: function(){},        // function(slideIndex, runtimeVars, options)
-    afterLoad: function(){},        // function(runtimeVars, options)
-    onPrevSlide: function(){},      // function(slideIndex, runtimeVars, options)
-    onNextSlide: function(){}       // function(slideIndex, runtimeVars, options)
+    beforeChange: function(){}, 
+    afterChange: function(){},  
+    slideshowEnd: function(){}, 
+    lastSlide: function(){},
+    afterInit: function(){},
+    afterLoad: function(){},
+    onPrevSlide: function(){},
+    onNextSlide: function(){}
 });
 ```
 
