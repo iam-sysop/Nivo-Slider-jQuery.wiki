@@ -18,4 +18,4 @@ NodeJS 10+, npm, uglifyJS, git (optional)
 
 **USAGE INSTRUCTIONS**
 
-_coming soon_
+[Settings and Callbacks](https://github.com/thecarnie/Nivo-Slider-jQuery/wiki/Settings-and-Callbacks)
