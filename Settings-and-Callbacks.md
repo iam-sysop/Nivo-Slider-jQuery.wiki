@@ -23,14 +23,14 @@ $('#slider').nivoSlider({
     prevText: 'Prev',
     nextText: 'Next',
     randomStart: false,
-    beforeChange: function(){}, 
-    afterChange: function(){},  
-    slideshowEnd: function(){}, 
-    lastSlide: function(){},
-    afterInit: function(){},
-    afterLoad: function(){},
-    onPrevSlide: function(){},
-    onNextSlide: function(){}
+    beforeChange: function(){},     // function(slideIndex, runtimeVars, options)
+    afterChange: function(){},      // function(slideIndex, runtimeVars, options)
+    slideshowEnd: function(){},     // function(slideIndex, runtimeVars, options)
+    lastSlide: function(){},        // function(slideIndex, runtimeVars, options)
+    afterInit: function(){},        // function(slideIndex, runtimeVars, options)
+    afterLoad: function(){},        // function(runtimeVars, options)
+    onPrevSlide: function(){},      // function(slideIndex, runtimeVars, options)
+    onNextSlide: function(){}       // function(slideIndex, runtimeVars, options)
 });
 ```
 
@@ -66,7 +66,6 @@ The slider also exposes several callback events.
 | `onPrevSlide` | Occurs prior to "previous" or "backward" slide direction change occurs<br>returns  `currentSlide`, `vars`, `options` |
 | `onNextSlide` | Occurs prior to "next" or "forward" slide direction change occurs<br>returns  `currentSlide`, `vars`, `options` |
 
-
-
-
-
+Callback Return Data:<br>
+**`options`**: javascript object reflecting "current settings" object above.<br>
+**`vars`**: javascript object containing following properties: `currentSlide` (integer), `currentImage` (string), `totalSlides` (integer), `running` (boolean), `paused` (boolean), `stop` (boolean), `controlNavEl` (false or jQuery object).
