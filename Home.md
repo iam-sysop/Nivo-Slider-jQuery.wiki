@@ -1,5 +1,5 @@
-## **Nivo-Slider**
-jQuery Version: v3.3.2
+## **Nivo-Slider for jQuery**
+Version: v3.3.2
 
 ### Basic Documentation
 
