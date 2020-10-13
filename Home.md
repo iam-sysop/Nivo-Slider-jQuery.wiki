@@ -4,7 +4,7 @@ jQuery Version v3.3
 ### Basic Documentation
 
 **USAGE REQUIREMENTS**
-* jQuery 1.9+ (tested up to jQuery 2.2.4)
+* jQuery 1.9+ (tested up to jQuery 3.5.1)
 
 
 **BUILD REQUIREMENTS AND INSTRUCTIONS**
